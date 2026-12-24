@@ -4,8 +4,9 @@
 Universidade Federal do Pampa (Unipampa) — Campus Alegrete, RS, Brazil
 
 [![GitHub](https://img.shields.io/badge/GitHub-bbvizzotto--run-181717?style=flat-square&logo=github)](https://github.com/bbvizzotto-run)
-[![Lattes](https://img.shields.io/badge/CNPq-Currículo_Lattes-00529B?style=flat-square)](http://lattes.cnpq.br/4322934136473940)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0000--0000--0000-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-2911-9972)
+[![Lattes](https://img.shields.io/badge/CNPq-Currículo_Lattes-00529B?style=flat-square)](https://lattes.cnpq.br/4322934136473940)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--2911--9972-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-2911-9972)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno_Vizzotto-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-vizzotto-41102228/)
 
 ---
 
